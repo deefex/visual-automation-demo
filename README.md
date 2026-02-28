@@ -84,6 +84,7 @@ GitHub Actions workflow: `.github/workflows/visual-tests.yml`
 
 - Runs visual tests on push/PR
 - Expects committed headless baselines in `tests/snapshots/chromium-headless/`
+- Uses a macOS runner to match the baseline rendering environment
 - Uploads `test-results/visual` as an artifact when the job fails
 
 ## Update baselines intentionally
