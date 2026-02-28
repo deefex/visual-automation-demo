@@ -1,0 +1,17 @@
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.venv/
+
+# Pytest / Playwright runtime artifacts
+.pytest_cache/
+test-results/
+playwright-report/
+
+# IDE / OS
+.DS_Store
+.vscode/
+.idea/
+
+.pycache_local/
